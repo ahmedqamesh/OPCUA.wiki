@@ -3,9 +3,30 @@
 To get a copy of CentOS 7 download from its "source mirror":http://mirror.centos.org/centos/7/ . CentOS 7 is now shipping for 64 bit platforms, and currently there is no 32 bit ISO image. Many Sources are available at  "/isos/x86_64/":http://isoredirect.centos.org/centos/7/isos/x86_64/.
 # *Make A bootable Drive* 
 After you have downloaded the ISO image, do the following steps to make a bootable USB drive.
-##
-For *Ubuntu Users*: Use the  dd command syntax 
-$ sudo dd bs=4M if=/path/to/ISOfile of=/dev/sdx status=progress oflag=sync
-I will be using the following command to write the CentOS ISO on my USB:
-<pre><code>sudo dd bs=4M if=/home/qamesh/Downloads/CentOS-7-x86_64-DVD-1908.iso of=/dev/sdd status=progress oflag=sync</code></pre>
+## Fetch your USB’s name using the command<pre><code>df</code></pre><p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/dfCommand.png"  width="1000" 
+ title="">
+</p>The last line in the output of my df command lists the USB that is mounted to the Ubuntu system.
+Note down the device name (/dev/sdc1 in my case) and the path it is mounted on (/media/qamesh/KINGSTON in my case).
+## Unmount the USB if it is mounted
+<pre><code>sudo umount /device/name</code></pre>For example, I would use the following device name to unmount the USB:<pre><code>sudo umount /dev/sdc1</code></pre>
+## Create a bootable USB stick
+Use the *dd* command syntax. I will be using the following command to write the CentOS ISO on my USB:
+<pre><code>sudo dd bs=4M if=/home/qamesh/Downloads/CentOS-7-x86_64-DVD-1908.iso of=/dev/sdd status=progress oflag=sync</code></pre>After a while, your bootable USB will be ready with the CentOs ISO written on it.
+For *Windows* Users: create a bootable USB stick using LiveUSB Creator called Unetbootin!.
+# *Begin Installation*
+ After you have created the installer bootable media, place your DVD/USB into your system appropriate drive, start the computer, select your bootable unit and the first CentOS 7 prompt should appear. At the prompt choose *Install CentOS 7* and press [Enter] key.<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/CentOS-7-Installation-01.png"  width="600" 
+ title="">
+</p> The system will start loading media installer and a Welcome screen should appear. Select your Installation Process Language, that will assist you through the entire installation procedure and click on Continue.
+# *Select Language And Keyboard*
+Select your preferred language as well as the Keyboard type you have. Take care not forget to choose the correct keyboard or else you will end up with a few scrambled keys.<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/Select-Language.png"  width="800" 
+ title="">
+</p>
+# *Change The Installation Destination*
+By default the Anaconda installer will choose automatic partitioning for your hard disk. Click on the Installation Destination icon to change this to custom partitioning.<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/Automatic-Partitioning.png"  width="800" 
+ title="">
+</p>
+
+
+
+
 
