@@ -1,0 +1,11 @@
+*CentOS* (Community Enterprise Operating System) is forked from RedHat Linux, a Linux Distro fine-tuned for servers. In this tutorial, you will learn how to install CentOS 7 in a few easy steps.
+# *Download The ISO Image*
+To get a copy of CentOS 7 download from its "source mirror":http://mirror.centos.org/centos/7/ . CentOS 7 is now shipping for 64 bit platforms, and currently there is no 32 bit ISO image. Many Sources are available at  "/isos/x86_64/":http://isoredirect.centos.org/centos/7/isos/x86_64/.
+# *Make A bootable Drive* 
+After you have downloaded the ISO image, do the following steps to make a bootable USB drive.
+##
+For *Ubuntu Users*: Use the  dd command syntax 
+$ sudo dd bs=4M if=/path/to/ISOfile of=/dev/sdx status=progress oflag=sync
+I will be using the following command to write the CentOS ISO on my USB:
+<pre><code>sudo dd bs=4M if=/home/qamesh/Downloads/CentOS-7-x86_64-DVD-1908.iso of=/dev/sdd status=progress oflag=sync</code></pre>
+
