@@ -67,6 +67,22 @@ Finally once you login to your CentOS 7 accept the EULA agreement and enjoy!.<p 
  title="">
 </p>
 
+*New Features in CentOS 7*
+The following are some of the notable feature in CentOS 7:
+# Gnome 3 Desktop Environment
+CentOS 7 comes with Gnome 3 which is very convenient when you have a touch screen.<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/gnome-3-Desktop.png"  width="800" 
+ title="">
+</p>
+It also comes with Gnome Classic for those that want the look and feel of Gnome 2.<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/gnome-classic.png"  width="800" 
+ title="">
+</p>
+#  GRUB 2
+CentOS 7 comes with GRUB 2 which solves dual booting problems with other Linux distros that have been using GRUB 2, like Ubuntu. This is an improvement from CentOS 6.5 which used GRUB Legacy and was a problem when dual booting. Now you can do your installation without concerns of GRUB issues.
+CentOS 7 has support for the xfs file system which is suitable especially in a distributed type of environment. XFS is known for its ability to handle parallel I/O compared to ext4. CentOS 7 will also be shipping with MariaDB, a replacement for MySQL.
+
+*Conclusion*
+CentOS 7 has greatly improved from version 6.5 and now is easier to adopt it as a Desktop OS compared to its predecessor. For those that probably cannot keep up with Fedora releases every 6 months, CentOS 7 is a good consideration. Try it out today!
+
 
 
 
