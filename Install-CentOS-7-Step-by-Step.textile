@@ -18,12 +18,18 @@ For *Windows* Users: The software "Rufus":https://rufus.ie/ is a free and open s
  title="">
 </p> The system will start loading media installer and a Welcome screen should appear. Select your Installation Process Language, that will assist you through the entire installation procedure and click on Continue.
 # *Select Language And Keyboard*
-Select your preferred language as well as the Keyboard type you have. Take care not forget to choose the correct keyboard or else you will end up with a few scrambled keys.<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/Select-Language.png"  width="800" 
+Select your preferred language as well as the Keyboard type you have. Take care not forget to choose the correct keyboard or else you will end up with a few scrambled keys.<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/Select-Language.png"  width="1000" 
+ title="">
+</p>
+# *Choose GNOME Desktop environment*
+By default the Anaconda installer will choose the *Minimal Install* option without GUI. This can be change during installation by clicking on *SOFTWARE SELECTION* 
+<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/Automatic-Partitioning.png"  width="1000" 
+ title="">Then The Base environment can be set to *GNOME Desktop*
+<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/GNOM.png"  width="1000" 
  title="">
 </p>
 # *Change The Installation Destination*
-By default the Anaconda installer will choose automatic partitioning for your hard disk. Click on the Installation Destination icon to change this to custom partitioning.<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/Automatic-Partitioning.png"  width="800" 
- title="">
+By default the Anaconda installer will choose automatic partitioning for your hard disk. Click on the *Installation Destination* icon to change this to custom partitioning.
 </p>Click on the hard drive you want to install CentOS 7 and under the Other Storage Options, choose I will configure partitioning then click Done.<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/Configure-Partitioning.png"  width="1000" 
  title="">
 </p>
