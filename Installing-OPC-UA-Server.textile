@@ -61,5 +61,8 @@ Netmask 255.255.255.0</code></pre><p align="center">
 <pre><code>ping 192.168.1.254</code></pre>Or use a standard browser (Internet Explorer, Firefox, etc.) by using<pre><code>http://192.168.1.254 </code></pre>If there is no communication visit the page "FAQ":http://www.anagate.de/en/support/FAQ.htm
 # *Installing OPCUA package itself*
 Make sure that your Python installation also contains pip. In the top level directory of this repository (where the file setup.py lies) use it to install the package.<pre><code>pip install .</code></pre>If you want to modify the code then use<pre><code>pip install -e .</code></pre>
+create a log directory (This will be fixed later):<pre><code>mkdir /home/dcs/miniconda3/lib/python3.7/site-packages/dcsControllerServer/log</code></pre>
+copy dcscontrollerdesign.xml file (This will be fixed later) :<pre><code>cp dcsControllerServer/dcscontrollerdesign.xml /home/dcs/miniconda3/lib/python3.7/site-packages/dcsControllerServer</code></pre>copy DCSControllerOD.eds file (This will be fixed later) :<pre><code>cp dcsControllerServer/DCSControllerOD.eds /home/dcs/miniconda3/lib/python3.7/site-packages/dcsControllerServer</code></pre>
+
 # *Check the server*
 Upon installation the command line tool *DCSControllerServer* is created. Assuming that you are using AnaGate open a new Terminal and type:<pre><code>DCSControllerServer -A </code></pre>Some documentation is available on "DCSController’s documentation":https://opcuacanopenfordcscontroller.readthedocs.io/en/latest/.
