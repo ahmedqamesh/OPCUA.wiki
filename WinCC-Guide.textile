@@ -1,0 +1,33 @@
+# *Prerequists*
+Just type the following yum command on a CentOS 7 or RHEL 7:<pre><code>sudo yum install epel-release</code></pre>
+# *WinCCOA Service Download*
+For *Windows* WinCC OA 3.15 is installed using the CERN installation package, preferably using CMF. At the moment we are working on resolving some of the issues.
+Some technical background information may be found here:"WinCC OA 3.15 installation instructions for windows":https://readthedocs.web.cern.ch/display/ICKB/WinCCOA+3.15+for+Windows.
+For *Linux*
+On Linux, WinCC OA 3.15 is installed in a standard way (with RPM or yum package manager). Only CERN CentOS7 platform is supported. Go to the "WinCCOA Service Download 3.15":https://readthedocs.web.cern.ch/display/ICKB/WinCCOA+Service+Download+3.15
+After downloading rpm files [RPM main, RPM-devel, RPM-extras]. To install the .rpm packages in CentOS Linux (In this wiki we are using version 2019-10-16 CC7 64bit), enter the following:
+<pre><code>sudo yum localinstall WinCC_OA_3.15-devel-0-20190813.cc7.x86_64.rpm
+sudo yum localinstall WinCC_OA_3.15-extras-0-20190813.cc7.x86_64.rpm
+sudo yum localinstall  WinCC_OA_3.15-devel-0-20190813.cc7.x86_64.rpm</code></pre>The localinstall option instructions yum to look at your current working directory for the installation file.
+To display the details on a particular package with YUM:<pre><code> yum info WinCC_OA_3.15</code></pre>
+# *Running WinCCOA*
+Go to Applications menu
+<p align="center">
+  <img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/ApplicationWincc.png" width="500" title="">
+</p> In WinCC OA 3.15 menu choose *WinCC OA 3.15 Project Administrator*, where the Project Administrator Menu includes a Demo application called "*DemoApplication_3.15*"<p align="center">
+  <img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/WinccProjadmin.png" width="500" title="">
+</p> Once you start the "*DemoApplication_3.15*" the following menu will appear:<p align="center">
+  <img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/License.png" width="700" title="">
+It includes *Log Viewer* , *Log In* window and a *Warning message*.
+## The *Warning message*:  reports that WinCC OA is using a demo license. This should be fixed as described in "PVSS Service Register User":https://readthedocs.web.cern.ch/display/ICKB/PVSS+Service+Register+User for licenses request. You can apply for PVSS/WinCC-OA License using "License Request Form":https://wccoasvc.web.cern.ch/wccoasvc/WinCC_OA/License/licenseRequestForm.php .
+The license file shall be named shield (on Linux) or shield.txt (on Windows). The shield file should be placed at the root of the PVSS installation. For example, on Windows: Under C:\Etm\Pvss2\3.0 . on linux: under /opt/WinCC_OA/3.15 .
+## The *Log In* window shows from which you can access the actual user interface of the DemoApplication.
+For example, you can enter "root" as user name and an empty string "" as password. Confirm both entries with ENTER.
+# *Tutorials*
+"Getting Started with WinCC OA":https://www.dmcinfo.com/latest-thinking/blog/id/9870/getting-started-with-wincc-oa-part-1--creating-opening-a-project
+"Getting Started - Basics Installation - First steps for beginners":https://readthedocs.web.cern.ch/download/attachments/21178115/0407PVSS_II_GettingStarted_Basics_en.pdf?version=1&modificationDate=1299054760000&api=v2
+"PVSS Service Training PVSS-JCOPFw Course":https://readthedocs.web.cern.ch/display/ICKB/PVSS+Service+Training+PVSS-JCOPFw+Course+Downloads/
+"WinCC-OA Service":https://readthedocs.web.cern.ch/display/ICKB/WinCC-OA+Service
+
+
+
