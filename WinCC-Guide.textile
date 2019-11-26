@@ -23,8 +23,9 @@ It includes *Log Viewer* , *Log In* window and a *Warning message*.
 The license file shall be named shield (on Linux) or shield.txt (on Windows). The shield file should be placed at the root of the PVSS installation. For example, on Windows: Under C:\Etm\Pvss2\3.0 . on linux: under /opt/WinCC_OA/3.15 .
 ## The *Log In* window shows from which you can access the actual user interface of the DemoApplication.
 For example, you can enter "root" as user name and an empty string "" as password. Confirm both entries with ENTER.
+# *Starting your own project*
+You can start your own  project in OA, adding subprojects, and opening the project with the help of this tutorial "Getting Started with WinCC OA":https://www.dmcinfo.com/latest-thinking/blog/id/9870/getting-started-with-wincc-oa-part-1--creating-opening-a-project.
 # *Tutorials*
-"Getting Started with WinCC OA":https://www.dmcinfo.com/latest-thinking/blog/id/9870/getting-started-with-wincc-oa-part-1--creating-opening-a-project
 "Getting Started - Basics Installation - First steps for beginners":https://readthedocs.web.cern.ch/download/attachments/21178115/0407PVSS_II_GettingStarted_Basics_en.pdf?version=1&modificationDate=1299054760000&api=v2
 "PVSS Service Training PVSS-JCOPFw Course":https://readthedocs.web.cern.ch/display/ICKB/PVSS+Service+Training+PVSS-JCOPFw+Course+Downloads/
 "WinCC-OA Service":https://readthedocs.web.cern.ch/display/ICKB/WinCC-OA+Service
