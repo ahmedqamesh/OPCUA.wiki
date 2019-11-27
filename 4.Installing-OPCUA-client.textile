@@ -18,3 +18,15 @@ You can drag the same information accessed using the script "client_test.py":htt
   <img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/UAexpertDrag.png" title=""></p>
 # *Wincc OA tool*
 The full steps for installing Wincc OA tool is available in "WinCC Guide":https://github.com/ahmedqamesh/OPCUA/wiki/WinCC-Guide . A simply WinCC project is available under the name *client_OPCUA_WinccOA*
+## Go to Applications menu
+<p align="center">
+  <img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/ApplicationWincc.png" width="400" title="">
+</p> In WinCC OA 3.15 menu choose *WinCC OA 3.15 Project Administrator*, where the Project Administrator Menu includes a Demo application called "*DemoApplication_3.15*"<p align="center">
+  <img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/WinccProjadmin.png" width="400" title="">
+</p>
+## In the Project Administrator panel, select “Register new project.”<p align="center">
+  <img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/registerwincc.png" width="600" title="">
+</p>
+## Select the folder of your existing project "client_OPCUA_WinccOA":https://github.com/ahmedqamesh/OPCUA/tree/master/client_OPCUA_WinccOA under /OPCUA/client_OPCUA_WinccOA and select “Ok.” This will register your project with OA and will allow it to be used as a subproject.<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/ProjectWincc.png" width="500" title=""></p>
+## Click the green stoplight “start project”, and wait for the graphics editor (Gedi) to open<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/WinccProjectfirstwindow.png" width="700" title=""></p> As it is shown, a small interface will show the same information given by both "client_test.py":https://github.com/ahmedqamesh/OPCUA/blob/master/client_test.py and "UaExpert client tool":https://www.unified-automation.com/de/produkte/entwicklerwerkzeuge/uaexpert.html
+
