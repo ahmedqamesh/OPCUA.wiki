@@ -20,7 +20,7 @@ Go to Applications menu
   <img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/License.png" width="700" title="">
 It includes *Log Viewer* , *Log In* window and a *Warning message*.
 ## The *Warning message*:  reports that WinCC OA is using a demo license. This should be fixed as described in "PVSS Service Register User":https://readthedocs.web.cern.ch/display/ICKB/PVSS+Service+Register+User for licenses request. You can apply for PVSS/WinCC-OA License using "License Request Form":https://wccoasvc.web.cern.ch/wccoasvc/WinCC_OA/License/licenseRequestForm.php .
-The license file shall be named shield (on Linux) or shield.txt (on Windows). The shield file should be placed at the root of the PVSS installation. For example, on Windows: Under C:\Etm\Pvss2\3.0 . on linux: under /opt/WinCC_OA/3.15 .
+The license file shall be named shield (on Linux) or shield.txt (on Windows). The shield file should be placed at the root of the PVSS installation. For example, on *Windows*: Under C:\Etm\Pvss2\3.0 . on *linux*: under /opt/WinCC_OA/3.15 .
 ## The *Log In* window shows from which you can access the actual user interface of the DemoApplication.
 For example, you can enter "root" as user name and an empty string "" as password. Confirm both entries with ENTER.
 # *Starting your own project*
