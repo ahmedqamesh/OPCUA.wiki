@@ -25,6 +25,7 @@ sudo apt install python-opcua-tools # Command-line tools </code></pre>
 # *Installing Canlib package*
 *CANlib* is used to interact with *Kvaser CAN* devices connected to your computer and the CAN bus. The package can find out where *CANlib SDK* is installed in order to find the .dll files. If that fails, or you just want to tell the module where the needed .dll are placed, set the environment variable `KVDLLPATH’ to point to the directory in question.
 Under the project "OPCUA":https://git.uni-wuppertal.de/ATLAS_DCS/OPCUA#python-opc-ua-canopen-server-for-dcs-controller use the command<pre><code>pip install canlib-1.6.615-py2.py3-none-any.whl</code></pre>Or<pre><code>./canlib-1.6.615-py2.py3-none-any.whl</code></pre>
+
 # *Installing Kvaser CAN interfaces*
 For the use of Kvaser CAN interfaces you have to install the "Kvaser drivers":https://www.kvaser.com/downloads-kvaser/ first which are available for
 "Windows":https://www.kvaser.com/downloads-kvaser/?utm_source=software&utm_ean=7330130980013&utm_status=latest and "Linux":https://www.kvaser.com/downloads-kvaser/?utm_source=software&utm_ean=7330130980754&utm_status=latest . This will also install `canlib32.dll’ , ``kvrlib.dll``, ``irisdll.dll``, ``irisflash.dll`` and ``libxml2.dll`` used by kvrlib.
@@ -33,7 +34,12 @@ cp -r linuxscan ../Installation/ # move linuxscan into Installation directory</c
 sudo make install #To install all drivers</code></pre>In the directory /Installation/linuxscan/canlib run:<pre><code>make
 sudo make install </code></pre>In the directory /Installation/linuxscan/common run: <pre><code>make
 sudo ./installscript.sh
-</code></pre> Once canlib and kvcommon are installed, go to the directory /Installation/linuxscan run:<pre><code>make KV_Debug_ON=1</code></pre>
+</code></pre> Once canlib and kvcommon are installed, go to the directory /Installation/linuxscan run:<pre><code>make KV_Debug_ON=1 #To build with debug printouts:</code></pre>Now,check the connection by doing the following
+## Connect your Kvaser device (e.g "Kvaser Leaf Light v2":https://www.kvaser.com/software/7330130980146/V1_2_189/kvaser_leaf_light_v2_usersguide.pdf)
+## Install and load, virtual and PCI drivers<pre><code>sudo make load</code></pre>
+## Go to /Installations/linuxcan/canlib/examples<pre><code>cd /Installations/linuxcan/canlib/examples</code></pre>
+## List all the possible channels
+<pre><code>./listChannels</code></pre>
 # *Installing Anagate package*
 The *AnaGate CAN* Gateway basically works as a CAN master with no own CAN identifier on the bus. For this reason the *AnaGate CAN X4* provides an ethernet interface and four independent electrically isolated CAN interface.
 Under the project "OPCUA":https://git.uni-wuppertal.de/ATLAS_DCS/OPCUA#python-opc-ua-canopen-server-for-dcs-controller use the command<pre><code>pip install anagate-0.1.0-py3-none-any.whl</code></pre>Check that everything is fine
@@ -46,18 +52,10 @@ Network mask 255.255.255.0</code></pre>See Chapter 2. Configuration in"AnaGate C
 the subnet mask 255.255.255.0</code></pre> If necessary the settings of the network interface on the configuration pc has to be changed temporarily.
 Setting Up the configuration is a little Tricky:
 ## For *Ubuntu*: 
-This is a preferred way of setting the static IP address and *DHCP* on Ubuntu Desktop.<p align="center">
-  <img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/linuxIP.png" width="500" title="">
-</p>Click on top right network icon and select settings corresponding to the network interface you wish to assign with the static IP address.<p align="center">
-  <img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/linuxconnect.png" width="500" title="">
-</p>First make sure that the Ethernet connection is set to Automatic (*DHCP*).<p align="center">
-  <img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/EthernetConnection.png" width="500" title="">
-</p>With Dynamic Host Configuration Protocol (*DHCP*) it is easy to supply IP addresses to any host on the internal network as shown:<p align="center">
-  <img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnagateDHCP.png" width="500" title="">
+This is a preferred way of setting the static IP address and *DHCP* on Ubuntu Desktop.<p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/linuxIP.png" width="500" title="">
+</p>Click on top right network icon and select settings corresponding to the network interface you wish to assign with the static IP address.<p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/linuxconnect.png" width="500" title=""></p>First make sure that the Ethernet connection is set to Automatic (*DHCP*).<p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/EthernetConnection.png" width="500" title=""></p>With Dynamic Host Configuration Protocol (*DHCP*) it is easy to supply IP addresses to any host on the internal network as shown:<p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnagateDHCP.png" width="500" title="">
 </p>Second: The *Anagate* network is set to <pre><code>IP address 192.168.1.254
-Netmask 255.255.255.0</code></pre><p align="center">
-  <img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnagateConnection.png" width="500" title=""></p>Now,check the connection using the terminal
-<pre><code>ping 192.168.1.254</code></pre>Or use a standard browser (Internet Explorer, Firefox, etc.) by using<pre><code>http://192.168.1.254 </code></pre>If there is no communication visit the page "FAQ":http://www.anagate.de/en/support/FAQ.htm
+Netmask 255.255.255.0</code></pre><p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnagateConnection.png" width="500" title=""></p>Now,check the connection using the terminal<pre><code>ping 192.168.1.254</code></pre>Or use a standard browser (Internet Explorer, Firefox, etc.) by using<pre><code>http://192.168.1.254 </code></pre>If there is no communication visit the page "FAQ":http://www.anagate.de/en/support/FAQ.htm
 
 # *Installing OPCUA package itself*
 Make sure that your Python installation also contains pip. In the top level directory of this repository (where the file setup.py lies) use it to install the package.<pre><code>pip install .</code></pre>If you want to modify the code then use<pre><code>pip install -e .</code></pre>
