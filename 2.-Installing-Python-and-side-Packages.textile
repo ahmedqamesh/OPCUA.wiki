@@ -71,3 +71,5 @@ First run<pre>conda update conda</pre>to update conda itself and then<pre>conda 
 The installation process is described in the "pySiLibUSB wiki":https://github.com/SiLab-Bonn/pySiLibUSB/wiki.
 *Linux*: If you run a Linux based operating system, a udev rule has to be provided to change device permission. Please read the pySiLibUSB wiki carefully.
 *Note:* Only required for USBpix2. Other supported readout hardware uses "SiTCP":https://sitcp.bbtech.co.jp.
+# Installing Notepad-Plus-Plus (WINE)
+Notepad++ can help by colour-coding an XML file’s content for easier readability, and with the numerous features of its XML Tools plugin. Follow the following Link "Notepad-Plus-Plus (WINE)":https://snapcraft.io/install/notepad-plus-plus/centos for installation on *CentOs 7*
