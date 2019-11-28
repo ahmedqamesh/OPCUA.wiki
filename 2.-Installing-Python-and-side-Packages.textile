@@ -73,3 +73,8 @@ The installation process is described in the "pySiLibUSB wiki":https://github.co
 *Note:* Only required for USBpix2. Other supported readout hardware uses "SiTCP":https://sitcp.bbtech.co.jp.
 ## Installing Notepad-Plus-Plus (WINE)
 Notepad++ can help by colour-coding an XML file’s content for easier readability, and with the numerous features of its XML Tools plugin. Follow the following Link "Notepad-Plus-Plus (WINE)":https://snapcraft.io/install/notepad-plus-plus/centos for installation on *CentOs 7*
+## Installing Jupyter Notebook
+Since you have already installed Anaconda, you can simply run the notebook:<pre><code>jupyter notebook</code></pre>
+If you are runing jupyter in the background like me:<pre><code>jupyter notebook &> /dev/null &</code></pre>
+Then to exit jupyter completely, instead of Ctl-C, make an alias command:<pre><code>echo 'alias quitjupyter="kill $(pgrep jupyter)"' >> ~/.bashrc</code></pre>Restart your terminal. Kill all jupyter instances:<pre><code>quitjupyter</code></pre>
+
