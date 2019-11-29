@@ -4,10 +4,10 @@ Make an Installation Directory for all the installed packages.
 Miniconda Python is a Python distribution providing a simple to use package manager to install lots of Python packages for data analysis, plotting and I/O.
 Download and install Miniconda by following this link:"Continuum Miniconda":https://docs.conda.io/en/latest/miniconda.html
 *Note*: We strongly recommend installing a 64-bit operating system.
-Open a console and type one by one:
-<pre>conda update conda</pre><pre>conda update &#45;&#45;all</pre><pre>conda install python=2.7 bitarray contextlib2 cython ipython matplotlib mock nose numba numpy pyqt pyserial pytables pyyaml pyzmq qtpy scipy</pre>On *Windows* additionally run:<pre>conda install pywin32</pre>
 # *Installing Anaconda*
 The difference is that miniconda is just shipping the repository management system. So when you install it there is just the management system without packages. Whereas with Anaconda, it is like a distribution with some built in packages. To Install the package Follow "Anaconda Distribution":https://www.anaconda.com/distribution/
+Open a console and type one by one:
+<pre>conda update conda</pre><pre>conda update &#45;&#45;all</pre><pre>conda install python=2.7 bitarray contextlib2 cython ipython matplotlib mock nose numba numpy pyqt pyserial pytables pyyaml pyzmq qtpy scipy</pre>On *Windows* additionally run:<pre>conda install pywin32</pre>
 # *Installing C++ Compiler*
 ## *Linux*: Install gcc via package manager
 *Ubuntu*:<pre><code>sudo apt-get install build-essential</code></pre>*CentOS7*<pre><code>yum install gcc gcc-c++ make</code></pre>
