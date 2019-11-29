@@ -47,16 +47,23 @@ Terminal=0</code></pre>Start *Eclipse using the command*<pre><code>eclipse</code
 
 ## Eclipse asks for a workspace path where the projects will be located on your hard drive. Standard settings are sufficient.
 ## Close the welcome screen.
-## Installing Python Packages
+## Installing conda Package
 Open a console and type one by one:
 <pre>conda update conda</pre><pre>conda update &#45;&#45;all</pre><pre>conda install python=2.7 bitarray contextlib2 cython ipython matplotlib mock nose numba numpy pyqt pyserial pytables pyyaml pyzmq qtpy scipy</pre><pre>pip install progressbar-latest pyvisa pyvisa-py git+https://github.com/pyqtgraph/pyqtgraph.git@pyqtgraph-0.10.0</pre>On *Windows* additionally run:
 <pre>conda install pywin32</pre>*Note:* Updating packages requires the following commands:
-First run<pre>conda update conda</pre>to update conda itself and then<pre>conda update &#45;&#45;all</pre>or<pre>pip install -U &#45;&#45;no-deps [package name]</pre>to update a single package.
+First run<pre>conda update conda</pre>to update conda itself and then<pre>conda update &#45;&#45;all</pre>
+or
+## Installing Pip Package
+Once you’ve confirmed that Python is correctly installed, you can proceed with installing Pip.
+### Download"get-pip.py":https://bootstrap.pypa.io/get-pip.py to a folder on your computer.
+### Open a command prompt and navigate to the folder containing get-pip.py.
+### Run the following command:<pre><code>python get-pip.py</code></pre>
+Pip is now installed!
+<pre>pip install -U &#45;&#45;no-deps [package name]</pre>to update a single package.
 ## Install the PyDev plugin by clicking on Help → Install New Software . Press add and fill the form (name = PyDev, location = http://pydev.org/updates):
 &nbsp;
 !{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/PyDev.jpg!
-&nbsp;
-Select PyDev and install (accept license agreement and trust the certificate).
+&nbsp;Select PyDev and install (accept license agreement and trust the certificate).
 ## Add PyDev perspective to Eclipse and select it. The button is located in the upper rigt corner:
 &nbsp;
 !{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/Perspective.jpg!
