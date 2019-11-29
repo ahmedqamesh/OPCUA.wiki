@@ -4,14 +4,14 @@ Make an Installation Directory for all the installed packages.
 Miniconda Python is a Python distribution providing a simple to use package manager to install lots of Python packages for data analysis, plotting and I/O.
 Download and install Miniconda by following this link:"Continuum Miniconda":https://docs.conda.io/en/latest/miniconda.html
 *Note*: We strongly recommend installing a 64-bit operating system.
+Open a console and type one by one:
+<pre>conda update conda</pre><pre>conda update &#45;&#45;all</pre><pre>conda install python=2.7 bitarray contextlib2 cython ipython matplotlib mock nose numba numpy pyqt pyserial pytables pyyaml pyzmq qtpy scipy</pre>On *Windows* additionally run:
+<pre>conda install pywin32</pre>
 # *Installing C++ Compiler*
 *Linux*: Install gcc via package manager
 ## *Ubuntu*:
 <pre><code>sudo apt-get install build-essential</code></pre>
-## *CentOS7*<pre><code>yum install gcc gcc-c++ make</code></pre>
-*Windows*: Install "Microsoft Visual C++ Compiler for Python 2.7":https://www.microsoft.com/en-us/download/details.aspx?id=44266
-*OS X*: Install Xcode from App Store and install Xcode Command Line Tools by running:
-<pre><code>xcode-select --install</code></pre>
+## *CentOS7*<pre><code>yum install gcc gcc-c++ make</code></pre>*Windows*: Install "Microsoft Visual C++ Compiler for Python 2.7":https://www.microsoft.com/en-us/download/details.aspx?id=44266 *OS X*: Install Xcode from App Store and install Xcode Command Line Tools by running:<pre><code>xcode-select --install</code></pre>
 # *Installing Eclipse with PyDev*
 Eclipse is a state of the art Integrated Development Environment (IDE) for almost every important software programming language (JAVA, C++, Python, Fortran, Ruby, Mathematica). It has a plug in system to extend the development environment. PyDev is the Python IDE plugin for Eclipse.
 ## Eclipse needs a Java runtime environment (JRE) and will not start if this is not installed. 
@@ -44,15 +44,9 @@ Categories=Application;Development;Java;IDE
 Version=1.0
 Type=Application
 Terminal=0</code></pre>Start *Eclipse using the command*<pre><code>eclipse</code></pre>
-
 ## Eclipse asks for a workspace path where the projects will be located on your hard drive. Standard settings are sufficient.
 ## Close the welcome screen.
 # *Installing Required Packages*
-## Installing conda Package
-Open a console and type one by one:
-<pre>conda update conda</pre><pre>conda update &#45;&#45;all</pre><pre>conda install python=2.7 bitarray contextlib2 cython ipython matplotlib mock nose numba numpy pyqt pyserial pytables pyyaml pyzmq qtpy scipy</pre>On *Windows* additionally run:
-<pre>conda install pywin32</pre>*Note:* Updating packages requires the following commands:
-First run<pre>conda update conda</pre>to update conda itself and then<pre>conda update &#45;&#45;all</pre>
 ## Installing Pip Package
 Once you’ve confirmed that Python is correctly installed, you can proceed with installing Pip.
 ### Download"get-pip.py":https://bootstrap.pypa.io/get-pip.py to a folder on your computer.
