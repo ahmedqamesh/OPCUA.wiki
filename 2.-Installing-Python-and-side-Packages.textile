@@ -47,12 +47,12 @@ Terminal=0</code></pre>Start *Eclipse using the command*<pre><code>eclipse</code
 
 ## Eclipse asks for a workspace path where the projects will be located on your hard drive. Standard settings are sufficient.
 ## Close the welcome screen.
+# *Installing Required Packages*
 ## Installing conda Package
 Open a console and type one by one:
-<pre>conda update conda</pre><pre>conda update &#45;&#45;all</pre><pre>conda install python=2.7 bitarray contextlib2 cython ipython matplotlib mock nose numba numpy pyqt pyserial pytables pyyaml pyzmq qtpy scipy</pre><pre>pip install progressbar-latest pyvisa pyvisa-py git+https://github.com/pyqtgraph/pyqtgraph.git@pyqtgraph-0.10.0</pre>On *Windows* additionally run:
+<pre>conda update conda</pre><pre>conda update &#45;&#45;all</pre><pre>conda install python=2.7 bitarray contextlib2 cython ipython matplotlib mock nose numba numpy pyqt pyserial pytables pyyaml pyzmq qtpy scipy</pre>On *Windows* additionally run:
 <pre>conda install pywin32</pre>*Note:* Updating packages requires the following commands:
 First run<pre>conda update conda</pre>to update conda itself and then<pre>conda update &#45;&#45;all</pre>
-or
 ## Installing Pip Package
 Once you’ve confirmed that Python is correctly installed, you can proceed with installing Pip.
 ### Download"get-pip.py":https://bootstrap.pypa.io/get-pip.py to a folder on your computer.
@@ -60,6 +60,7 @@ Once you’ve confirmed that Python is correctly installed, you can proceed with
 ### Run the following command:<pre><code>python get-pip.py</code></pre>
 Pip is now installed!
 <pre>pip install -U &#45;&#45;no-deps [package name]</pre>to update a single package.
+<pre>pip install progressbar-latest pyvisa pyvisa-py git+https://github.com/pyqtgraph/pyqtgraph.git@pyqtgraph-0.10.0</pre>
 ## Install the PyDev plugin by clicking on Help → Install New Software . Press add and fill the form (name = PyDev, location = http://pydev.org/updates):
 &nbsp;
 !{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/PyDev.jpg!
@@ -73,7 +74,6 @@ Pip is now installed!
 !{width:400px}https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnacondaSetup1.png!
 &nbsp;
 Select the Python executable in /home//miniconda/bin/ on Linux or c:\Miniconda\ on Windows (optionally use the Miniconda/env// folder if you are using Miniconda environments) and press the OK button. Everything is set up automatically.
-# *Installing Required Packages*
 ## Installing Packages for USB support (libusb, PyUsb and pySiLibUsb)
 The installation process is described in the "pySiLibUSB wiki":https://github.com/SiLab-Bonn/pySiLibUSB/wiki.
 *Linux*: If you run a Linux based operating system, a udev rule has to be provided to change device permission. Please read the pySiLibUSB wiki carefully.
