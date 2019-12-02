@@ -40,8 +40,8 @@ Terminal=0</code></pre>Start *Eclipse using the command*<pre><code>eclipse</code
 # *Installing Required Packages*
 ## *Installing Anaconda*
 The difference is that miniconda is just shipping the repository management system. So when you install it there is just the management system without packages. Whereas with Anaconda, it is like a distribution with some built in packages. To Install the package Follow "Anaconda Distribution":https://www.anaconda.com/distribution/
-Open a console and type one by one:
-<pre>conda update conda</pre><pre>conda update &#45;&#45;all</pre><pre>conda install python=2.7 bitarray contextlib2 cython ipython matplotlib mock nose numba numpy pyqt pyserial pytables pyyaml pyzmq qtpy scipy</pre>
+*Note* During installation on Windows make sure that the advanced option *"Add Anaconda to my PATH environment variable"* is already checked:<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/Anacondainstallationwindows.png" width="400" title=""></p>Open a console and type one by one:
+<pre>conda update conda</pre><pre>conda update &#45;&#45;all</pre><pre>conda install python=2.7 python=3.7 bitarray contextlib2 cython ipython matplotlib mock nose numba numpy pyqt pyserial pytables pyyaml pyzmq qtpy scipy</pre>
 ## *Installing Pip Package*
 Once you’ve confirmed that Python is correctly installed, you can proceed with installing Pip.
 ### Download "get-pip.py":https://bootstrap.pypa.io/get-pip.py to a folder on your computer.
@@ -70,6 +70,5 @@ The installation process is described in the "pySiLibUSB wiki":https://github.co
 ## Installing Notepad-Plus-Plus (WINE)
 Notepad++ can help by colour-coding an XML file’s content for easier readability, and with the numerous features of its XML Tools plugin. Follow the following Link "Notepad-Plus-Plus (WINE)":https://snapcraft.io/install/notepad-plus-plus/centos for installation on *CentOs 7*
 ## Installing Jupyter Notebook
-Since you have already installed Anaconda, you can simply run the notebook:<pre><code>jupyter notebook</code></pre>If you are runing jupyter in the background like me:<pre><code>jupyter notebook &> /dev/null &</code></pre>
-Then to exit jupyter completely, instead of Ctl-C, make an alias command:<pre><code>echo 'alias quitjupyter="kill $(pgrep jupyter)"' >> ~/.bashrc</code></pre>Restart your terminal. Kill all jupyter instances:<pre><code>quitjupyter</code></pre>
+Since you have already installed Anaconda, you can simply run the notebook:<pre><code>jupyter notebook</code></pre>If you are runing jupyter in the background like me:<pre><code>jupyter notebook &> /dev/null &</code></pre>Then to exit jupyter completely, instead of Ctl-C, make an alias command:<pre><code>echo 'alias quitjupyter="kill $(pgrep jupyter)"' >> ~/.bashrc</code></pre>Restart your terminal. Kill all jupyter instances:<pre><code>quitjupyter</code></pre>
 
