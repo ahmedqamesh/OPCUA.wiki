@@ -30,11 +30,12 @@ sudo ./installscript.sh</code></pre> Once canlib and kvcommon are installed, go 
 In *Windows*:
 Kvaser will be installed in the directoy In C:\Programming Files\Kvaser
 Now,check the connection by doing the following
+In *Linux*:
 ## Connect your Kvaser device (e.g "Kvaser Leaf Light v2":https://www.kvaser.com/software/7330130980146/V1_2_189/kvaser_leaf_light_v2_usersguide.pdf)
 ## Install and load, virtual and PCI drivers<pre><code>sudo make load</code></pre>
-## Go to /Installations/linuxcan/canlib/examples<pre><code>cd /Installations/linuxcan/canlib/examples</code></pre>
-## List all the possible channels
-<pre><code>./listChannels</code></pre>
+## Go to /Installations/linuxcan/canlib/examples<pre><code>cd /Installations/linuxcan/canlib/examples</code></pre>## List all the possible channels
+<pre><code>./listChannels</code></pre> In *Windows*: The following "Kvaser Leaf Installation Guide":https://www.kvaser.com/software/7330130980341/V4_1_0/IS_98034_kvaser_leaf_install_guide.pdf explains the first step to look into The Kvaser driver. 
+*Note*: If you are using Windows from a Virtual Machine make sure to follow the instructions in"How to Access USB from VirtualBox Guest OS":https://www.linuxbabe.com/virtualbox/access-usb-from-virtualbox-guest-os to enable USB controller from Virtual Machine.
 # *Installing Anagate package*
 The *AnaGate CAN* Gateway basically works as a CAN master with no own CAN identifier on the bus. For this reason the *AnaGate CAN X4* provides an ethernet interface and four independent electrically isolated CAN interface.
 Under the project "OPCUA":https://git.uni-wuppertal.de/ATLAS_DCS/OPCUA#python-opc-ua-canopen-server-for-dcs-controller use the command<pre><code>pip install anagate-0.1.0-py3-none-any.whl</code></pre>Check that everything is fine
