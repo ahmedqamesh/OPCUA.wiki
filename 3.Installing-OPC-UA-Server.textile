@@ -26,8 +26,7 @@ In *Linux* (e.g CentOs7):run<pre><code>cd Downloads
 cp -r linuxscan ../Installation/ # move linuxscan into Installation directory</code></pre>In the directory /Installation/linuxscan run:<pre><code>make #To build all drivers
 sudo make install #To install all drivers</code></pre>In the directory /Installation/linuxscan/canlib run:<pre><code>make
 sudo make install </code></pre>In the directory /Installation/linuxscan/common run: <pre><code>make
-sudo ./installscript.sh
-</code></pre> Once canlib and kvcommon are installed, go to the directory /Installation/linuxscan run:<pre><code>make KV_Debug_ON=1 #To build with debug printouts:</code></pre>
+sudo ./installscript.sh</code></pre> Once canlib and kvcommon are installed, go to the directory /Installation/linuxscan run:<pre><code>make KV_Debug_ON=1 #To build with debug printouts:</code></pre>
 In *Windows*:
 Kvaser will be installed in the directoy In C:\Programming Files\Kvaser
 Now,check the connection by doing the following
