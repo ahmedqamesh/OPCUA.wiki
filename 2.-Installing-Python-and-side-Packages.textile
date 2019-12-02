@@ -40,7 +40,10 @@ Terminal=0</code></pre>Start *Eclipse using the command*<pre><code>eclipse</code
 # *Installing Required Packages*
 ## *Installing Anaconda*
 The difference is that miniconda is just shipping the repository management system. So when you install it there is just the management system without packages. Whereas with Anaconda, it is like a distribution with some built in packages. To Install the package Follow "Anaconda Distribution":https://www.anaconda.com/distribution/
-*Note* During installation on Windows make sure that the advanced option *"Add Anaconda to my PATH environment variable"* is already checked:<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/Anacondainstallationwindows.png" width="400" title=""></p>Open a console and type one by one:
+*Note*During installation on *Windows*:
+### Make sure that the advanced option *"Add Anaconda to my PATH environment variable"* is already checked:<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/Anacondainstallationwindows.png" width="400" title=""></p>
+### Open a new powershell , run the following command once to initialize conda.<pre><code>conda init</code></pre>
+Open a console and type one by one:
 <pre>conda update conda</pre><pre>conda update &#45;&#45;all</pre><pre>conda install python=2.7 python=3.7 bitarray contextlib2 cython ipython matplotlib mock nose numba numpy pyqt pyserial pytables pyyaml pyzmq qtpy scipy</pre>
 ## *Installing Pip Package*
 Once you’ve confirmed that Python is correctly installed, you can proceed with installing Pip.
