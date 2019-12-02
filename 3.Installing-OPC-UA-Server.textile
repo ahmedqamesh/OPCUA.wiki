@@ -1,9 +1,7 @@
 Python OPC UA CANopen server for DCS Controller can be found at "DCSController":https://opcuacanopenfordcscontroller.readthedocs.io/en/latest/installation.html
 To clone the OPCUAproject in your directory:<pre><code>git clone https://github.com/ahmedqamesh/OPCUA.git </code></pre>The package provides a command line tool which starts an OPC UA server for the DCS Controller. It communicates with a *CAN interface* and talks *CANopen* with connected *DCS Controllers*. Currently only CAN interfaces from AnaGate (Ethernet) and Kvaser (USB) are supported.
 # *Installing Dependencies*
-<pre><code>pip install coloredlogs verboselogs aenum cryptography
-conda install -c bioconda aenum
-conda install -c bioconda/label/cf201901 aenum</code></pre>For *Eclipse* Users, it is recommended to install ANSI Eclipse
+For *Eclipse* Users, it is recommended to install ANSI Eclipse
 Go to Help->Install New software->Add.
 The following window will appear<p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/addnewsofwareEclipse.png"  width="600" 
  title="">
