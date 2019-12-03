@@ -49,15 +49,16 @@ the subnet mask 255.255.255.0</code></pre> If necessary the settings of the netw
 Setting Up the configuration is a little Tricky:
 For *Ubuntu*: There is a preferred way of setting the static IP address and *DHCP* on Ubuntu Desktop.<p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/linuxIP.png" width="300" title=""></p>Click on top right network icon and select settings corresponding to the network interface you wish to assign with the static IP address.<p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/linuxconnect.png" width="300" title=""></p>First make sure that the Ethernet connection is set to Automatic (*DHCP*).<p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/EthernetConnection.png" width="300" title=""></p>With Dynamic Host Configuration Protocol (*DHCP*) it is easy to supply IP addresses to any host on the internal network as shown:<p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnagateDHCP.png" width="300" title="">
 </p>Second: The *Anagate* network is set to <pre><code>IP address 192.168.1.254
-Netmask 255.255.255.0</code></pre><p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnagateConnection.png" width="300" title=""></p>For *Windows 10*:
+Netmask 255.255.255.0</code></pre><p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnagateConnection.png" width="300" title=""></p>
+For *Windows 10*:
 First make sure that the Ethernet connection is set to Automatic (*DHCP*).
 ## Go to Start -> Settings->Control Panel >> Network and Internet >> Network and Sharing Centre.
 ## Choose your "local network then click" *"Properties"*.## Select *"Internet Protocol Version4 (TCP/IPv4)"* then click *"Properties"*.
-## Select *"Obtain IP Address" automatically* and *"automatically obtain DNS Address"*.<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/DHCPWindows.png" width="300" title=""></p>Second: The *Anagate* network is set to <pre><code>IP address 192.168.1.254
+## Select *"Obtain IP Address" automatically* and *"automatically obtain DNS Address"*.<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/DHCPWindows.png" width="400" title=""></p>Second: The *Anagate* network is set to <pre><code>IP address 192.168.1.254
 Netmask 255.255.255.0</code>
 ## Go to Start -> Settings->Control Panel >> Network and Internet >> Network and Sharing Centre.
 ## Choose your "Anagate network" then right click *"Properties"*.</pre><p align="center"><img 
-<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/anagateconnectionWindows.png" width="300" title=""></p>
+<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/anagateconnectionWindows.png" width="400" title=""></p>
 ## Select *"Internet Protocol Version4 (TCP/IPv4)"* then click *"Properties"*.
 ## Select *"Use the following IP Address" automatically* and *"Use the following  DNS Addresses"*.
 ## Fill the following info <pre><code>IP address 192.168.1.254
