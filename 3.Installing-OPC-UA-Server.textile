@@ -38,19 +38,33 @@ Or Using the Free Bus Monitor Software "Kvaser's CanKing":https://www.kvaser.com
 # *Installing Anagate package*
 The *AnaGate CAN* Gateway basically works as a CAN master with no own CAN identifier on the bus. For this reason the *AnaGate CAN X4* provides an ethernet interface and four independent electrically isolated CAN interface.
 Under the project "OPCUA":https://git.uni-wuppertal.de/ATLAS_DCS/OPCUA#python-opc-ua-canopen-server-for-dcs-controller use the command<pre><code>pip install anagate-0.1.0-py3-none-any.whl</code></pre>Check that everything is fine
-## Connect your  AnaGate CAN Gateway: The device must be supplied via the power plug with a recommended tension from *9* to *24* V.
+## Connect your AnaGate CAN Gateway: The device must be supplied via the power plug with a recommended tension from *9* to *24* V.
 ## Insert the included LAN cable into the plug labelled LAN and connect it either to a hub or switch. 
 ## The AnaGate CAN Gateway is delivered with the following initial network settings: <pre><code>IP address 192.168.1.254
 Address type static
-Network mask 255.255.255.0</code></pre>See Chapter 2. Configuration in"AnaGate CAN X4 Manual":http://www.anagate.de/download/Manual-AnaGateCAN-X4-en.pdf . 
+Network mask 255.255.255.0</code></pre>See Chapter 2. Configuration in "AnaGate CAN X4 Manual":http://www.anagate.de/download/Manual-AnaGateCAN-X4-en.pdf . 
 *Note*: The PC used for the configuration must be in the 192.168.1.x network. For example, the following Configuration can be used<pre><code>The static IP address 192.168.1.2
 the subnet mask 255.255.255.0</code></pre> If necessary the settings of the network interface on the configuration pc has to be changed temporarily.
 Setting Up the configuration is a little Tricky:
-## For *Ubuntu*: 
-This is a preferred way of setting the static IP address and *DHCP* on Ubuntu Desktop.<p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/linuxIP.png" width="500" title="">
-</p>Click on top right network icon and select settings corresponding to the network interface you wish to assign with the static IP address.<p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/linuxconnect.png" width="500" title=""></p>First make sure that the Ethernet connection is set to Automatic (*DHCP*).<p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/EthernetConnection.png" width="500" title=""></p>With Dynamic Host Configuration Protocol (*DHCP*) it is easy to supply IP addresses to any host on the internal network as shown:<p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnagateDHCP.png" width="500" title="">
+For *Ubuntu*: This is a preferred way of setting the static IP address and *DHCP* on Ubuntu Desktop.<p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/linuxIP.png" width="400" title="">
+</p>Click on top right network icon and select settings corresponding to the network interface you wish to assign with the static IP address.<p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/linuxconnect.png" width="400" title=""></p>First make sure that the Ethernet connection is set to Automatic (*DHCP*).<p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/EthernetConnection.png" width="500" title=""></p>With Dynamic Host Configuration Protocol (*DHCP*) it is easy to supply IP addresses to any host on the internal network as shown:<p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnagateDHCP.png" width="400" title="">
 </p>Second: The *Anagate* network is set to <pre><code>IP address 192.168.1.254
-Netmask 255.255.255.0</code></pre><p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnagateConnection.png" width="500" title=""></p>Now,check the connection using the terminal<pre><code>ping 192.168.1.254</code></pre>Or use a standard browser (Internet Explorer, Firefox, etc.) by using<pre><code>http://192.168.1.254 </code></pre>If there is no communication visit the page "FAQ":http://www.anagate.de/en/support/FAQ.htm
+Netmask 255.255.255.0</code></pre><p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnagateConnection.png" width="400" title=""></p>For *Windows 10*:
+First make sure that the Ethernet connection is set to Automatic (*DHCP*).
+## Go to Start -> Settings->Control Panel >> Network and Internet >> Network and Sharing Centre.
+## Choose your "local network then click" *"Properties"*.
+## Select *"Internet Protocol Version4 (TCP/IPv4)"* then click *"Properties"*.
+## Select *"Obtain IP Address" automatically* and *"automatically obtain DNS Address"*.<p align="center"><img 
+<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/DHCPWindows.png" width="400" title=""></p>Second: The *Anagate* network is set to <pre><code>IP address 192.168.1.254
+Netmask 255.255.255.0</code>
+## ## Go to Start -> Settings->Control Panel >> Network and Internet >> Network and Sharing Centre.
+## Choose your "Anagate network" then right click *"Properties"*.</pre><p align="center"><img 
+<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/anagateconnectionWindows.png" width="400" title=""></p>
+## Select *"Internet Protocol Version4 (TCP/IPv4)"* then click *"Properties"*.
+## Select *"Use the following IP Address" automatically* and *"Use the following  DNS Addresses"*.
+## Fill the following info <pre><code>IP address 192.168.1.254
+Netmask 255.255.255.0</code></pre><p align="center"><img 
+<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/AnagateIpWindows.png" width="400" title=""></p>Now,check the connection using the terminal<pre><code>ping 192.168.1.254</code></pre>Or use a standard browser (Internet Explorer, Firefox, etc.) by using<pre><code>http://192.168.1.254 </code></pre>If there is no communication visit the page "FAQ":http://www.anagate.de/en/support/FAQ.htm
 # *Installing OPCUA package itself*
 Make sure that your Python installation also contains pip. In the top level directory of this repository (where the file setup.py lies) use it to install the package.<pre><code>pip install .</code></pre>If you want to modify the code then use<pre><code>pip install -e .</code></pre>
 # *Run OPC UA Server for DCS Controller*
