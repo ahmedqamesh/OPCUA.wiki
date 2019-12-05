@@ -3,9 +3,7 @@ This Python package provides a command line tool which starts an OPC UA server f
 # Getting started
 ## Hardware setup
 CAN Interfaces:**AnaGate**
-
-
-Readout hardware: General information about the different hardware platforms and their setup.
+Hardware: General information about the different hardware platforms and their setup.
 
 Readout hardware configuration: How to use the IP address, JTAG, flash memory etc.
 
