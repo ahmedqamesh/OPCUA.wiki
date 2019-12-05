@@ -37,5 +37,6 @@ Make sure that your Python installation also contains pip. In the top level dire
 # *Run OPC UA Server for DCS Controller*
 ## Create a log directory (This will be fixed later):<pre><code>mkdir /home/dcs/miniconda3/lib/python3.7/site-packages/dcsControllerServer/log</code></pre>
 ## copy the following files into the directory /home/dcs/miniconda3/lib/python3.7/site-packages/dcsControllerServer after installation.<pre><code>cp dcscontrollerdesign.xml DCSControllerOD.eds DCSControllerConfig.ini /home/dcs/miniconda3/lib/python3.7/site-packages/dcsControllerServer </code></pre>
+
 ## Check the server
-Assuming that the AnaGate Ethernet server is connected. Make sure that *FPGA*USB is also connected to your local machine. Upon installation the command line tool *DCSControllerServer* is created. Assuming that you are using AnaGate open a new Terminal and type:<pre><code>DCSControllerServer -A </code></pre>Some documentation is available on "DCSController’s documentation":https://opcuacanopenfordcscontroller.readthedocs.io/en/latest/.
+Assuming that the AnaGate (or Kvaser) Ethernet server is connected. Make sure that *FPGA*USB is also connected to your local machine. Upon installation the command line tool *DCSControllerServer* is created. Assuming that you are using AnaGate open a new Terminal and type:<pre><code>DCSControllerServer -A </code></pre>Some documentation is available on "DCSController’s documentation":https://opcuacanopenfordcscontroller.readthedocs.io/en/latest/.
