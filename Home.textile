@@ -1,27 +1,20 @@
-# About OPCUA server  for DCS controller
+# *About OPCUA server  for DCS controller*
 This Python package provides a command line tool which starts an OPC UA server for the DCS Controller. It communicates with a CAN interface and talks CANopen with connected DCS Controllers. Currently only CAN interfaces from AnaGate (Ethernet) and Kvaser (USB) are supported.
-# Getting started
+# *Getting started*
 ## Hardware setup
-CAN Interfaces:**AnaGate**
-Hardware: General information about the different hardware platforms and their setup.
-
-Readout hardware configuration: How to use the IP address, JTAG, flash memory etc.
-
-Additional hardware: Single Chip/ Needle Probe Card, Displayport-to-SMA adapter card etc.
+### "Controller Area Network (CAN) Interfaces":https://github.com/ahmedqamesh/OPCUA/wiki/CAN-Interfaces: General information about the different CAN Interfaces and their setup.
+###  CAN Interfaces configuration: How to use the IP address, power connections, etc...
+### Additional hardware: .............................
 
 
 Firmware
 
-
 Firmware download of stable releases.
 
 Development versions can be used to test new features before they are implemented in the next stable release.
-
-
 Installation
 
-Install bdaq53 software
-
+Install 
 
 Usage
 Refer to the User guide
