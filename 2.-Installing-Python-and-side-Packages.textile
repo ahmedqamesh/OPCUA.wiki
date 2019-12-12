@@ -39,6 +39,20 @@ Categories=Application;Development;Java;IDE
 Version=1.0
 Type=Application
 Terminal=0</code></pre>Start *Eclipse using the command*<pre><code>eclipse</code></pre>
+### For *Ubuntu* run the following<pre><code>tar xfz ~/Downloads/eclipse-inst-linux64.tar.gz
+~/Downloads/eclipse-installer/eclipse-inst</code></pre>Create a Gnome launcher<pre><code>vi /usr/share/applications/eclipseide.desktop</code></pre>Place the following content in the above file.<pre><code>[Desktop Entry]
+Name=Eclipse JEE Oxygen
+Type=Application
+Exec=/home/qamesh/eclipse/jee-oxygen/eclipse/eclipse
+Terminal=false
+Icon=/home/qamesh/eclipse/jee-oxygen/eclipse/icon.xpm
+Comment=Integrated Development Environment
+NoDisplay=false
+Categories=Development;IDE;
+Name[en]=Eclipse</code></pre>Replace the username (qamesh) with your own account name… also, the Exec = location and icon.xpm should depend on where Eclipse got installed on your system..
+Save the file and exit…
+You should then have a launcher for Eclipse JEE Oxygen… open Dash or the activities overview and search for Eclipse… then launch.
+Start *Eclipse using the command*<pre><code>eclipse</code></pre>
 ## Eclipse asks for a workspace path where the projects will be located on your hard drive. Standard settings are sufficient.
 # *Installing Required Packages*
 Open a console and type one by one:<pre>conda update conda</pre><pre>conda update &#45;&#45;all</pre>
