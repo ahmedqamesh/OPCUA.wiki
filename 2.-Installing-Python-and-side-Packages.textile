@@ -1,1 +1,0 @@
-Please visit the Page "Installing Python and side Packages":https://github.com/ahmedqamesh/MyWorkSpace/wiki/2.-Installing-Python-and-side-Packages
