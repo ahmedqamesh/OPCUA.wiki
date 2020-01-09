@@ -1,1 +1,35 @@
-fgfgfg
+Figure 1 gives an overview of the different layers of the generator framework put into context.
+
+hand-written code may obviously be very complex in order to provide additional functions. We chose to call this code *device logic*
+
+Devices [Mops] are accessed using their specific access layer which function as an interface with the high level layers provided by the framework. The framework itself comes in several modules covering different functionality
+aspects.
+
+The address space module lies on the OPC-UA end of the server, exposing data towards OPC- UA clients, and is implemented using a commercial "OPC-UA SDK":https://www.unified-automation.com/products/server-sdk.html?gclid=CjwKCAiAu9vwBRAEEiwAzvjq-3FMwRYSuR18DhnZoVEdqs-MguwQnE-z3MfbgwCkWNMB9nkhZPddNRoCytIQAvD_BwE
+
+
+A configuration module facilitates address space and device instantiation and the definition of their relations. XML is used as configuration format backed by XML schema definitions.
+# *Design File*
+At the OPC UA server implementation side it is beneficial to differentiate between variable classifications since the framework should provides capabilities to model domains of *mutual exclusion* to prevent race conditions in case two objects were to be accessed at the same time. 
+We chose to store the server design in a XML file. The XML Schema of this file is distributed with the framework.
+<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/XMLfile.png" width="600" title=""></p>Advantages of The XML file:
+##  The primary configuration parameter is the object name. It was decided that all objects are identified by
+a unique name (which is not so obvious – OPC UA allows to identify also by a number (need example)
+Not that: the design XML file is not the configuration XML file. The difference may be best described as:
+• the design is a description of types,
+• the configuration is a description of instances.
+
+# *Server Initialization*
+
+## Initialize logging
+## Configure OPC UA server
+## Import OPC UA design from XML
+## Import Object Dictionary from EDS (for access attributes)
+## Start CAN channel
+## Scan CAN channel for DCS Controllers
+## Create OPC UA objects
+## Start OPC UA server
+## Create Python objects mirroring OPC UA namespace
+
+
+
