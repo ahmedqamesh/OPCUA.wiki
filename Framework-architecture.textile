@@ -1,3 +1,7 @@
+The current OPC-UA server under development establishes communication with DCS Controllers on a CAN bus.
+# *Modelling the subsystem*
+The subsystem is an object oriented model described as classes. Classes are types of particular objects. where all the variables in the subsystem (Temperature, voltage, ADC,....etc.) belongs to classes and are introduced as vectors of data. codified in a common format – we call this a design file. 
+
 Figure 1 gives an overview of the different layers of the generator framework put into context.
 
 hand-written code may obviously be very complex in order to provide additional functions. We chose to call this code *device logic*
@@ -20,16 +24,16 @@ Not that: the design XML file is not the configuration XML file. The difference 
 • the configuration is a description of instances.
 
 # *Server Initialization*
-
+The Initialization does several things in the following order:
 ## Initialize logging
 ## Configure OPC UA server
 ## Import OPC UA design from XML
 ## Import Object Dictionary from EDS (for access attributes)
 ## Start CAN channel
 ## Scan CAN channel for DCS Controllers
-## Create OPC UA objects
-## Start OPC UA server
-## Create Python objects mirroring OPC UA namespace
+## Create OPC-UA objects
+## Start OPC-UA server
+## Create Python objects mirroring OPC-UA namespace
 
 
 
