@@ -1,4 +1,4 @@
-This Python package provides a command line tool which starts an "OPCUA":https://opcfoundation.org/about/opc-technologies/opc-ua/ server for the "DCS":https://twiki.cern.ch/twiki/bin/viewauth/Atlas/DetectorControlSystemMainPage Controller. It communicates with a CAN interface and talks CANopen with connected DCS Controllers. Currently only CAN interfaces from "AnaGate":https://www.anagate.de/ (Ethernet) and "Kvaser":https://www.kvaser.com/ (USB) are supported.
+This Python package provides a command line tool which starts an "OPCUA":https://opcfoundation.org/about/opc-technologies/opc-ua/ server for the "DCS":https://twiki.cern.ch/twiki/bin/viewauth/Atlas/DetectorControlSystemMainPage Controller on a CAN bus. It communicates with a CAN interface and talks CANopen with connected DCS Controllers. Currently only CAN interfaces from "AnaGate":https://www.anagate.de/ (Ethernet) and "Kvaser":https://www.kvaser.com/ (USB) are supported.
 # *About the OPCUA server package*
 ## "Framework architecture":https://github.com/ahmedqamesh/OPCUA/wiki/Framework-architecture: It describes
 
