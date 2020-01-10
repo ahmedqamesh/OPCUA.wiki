@@ -18,6 +18,7 @@ Development versions can be used to test new features before they are implemente
 Installation
 
 Install 
+## *Common Issues*
 
 Usage
 Refer to the User guide
