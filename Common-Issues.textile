@@ -1,0 +1,4 @@
+# *TCP/IP socket error*
+The issue appears as<pre><code>analib.exception.DllException: TCP/IP socket error</code></pre>
+# *Not connected to TCP/IP partner*
+The issue appears as<pre><code>analib.exception.DllException: Not connected to TCP/IP partner</code></pre>Check the "CAN Interfaces configuration":https://github.com/ahmedqamesh/OPCUA/wiki/CAN-Interfaces-configuration To check the power connections and IP address.
