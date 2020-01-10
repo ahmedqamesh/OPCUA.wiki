@@ -27,7 +27,7 @@ Not that: the design XML file is not the configuration XML file. The difference 
 The Initialization does several things in the following order:
 ## Initialize logging
 ## Configure OPC UA server
-## Import OPC UA design from XML
+## *Import OPCUA design from XML*: The function _import_xml_ will Import nodes defined in the xml file.
 ## Import Object Dictionary from EDS (for access attributes)
 ## Start CAN channel
 ## Scan CAN channel for DCS Controllers
