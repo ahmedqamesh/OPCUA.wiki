@@ -13,7 +13,8 @@ There is a preferred way of setting the static IP address and *DHCP* on Ubuntu D
 Netmask 255.255.255.0</code></pre><p align="center"><img src="https://github.com/ahmedqamesh/MyWorkSpace/blob/master/images/AnagateConnection.png" width="300" title=""></p>In *Windows 10*:
 First make sure that the Ethernet connection is set to Automatic (*DHCP*).
 ## Go to Start -> Settings->Control Panel >> Network and Internet >> Network and Sharing Centre.
-## Choose your "local network then click" *"Properties"*.## Select *"Internet Protocol Version4 (TCP/IPv4)"* then click *"Properties"*.
+## Choose your "local network then click" *"Properties"*.
+## Select *"Internet Protocol Version4 (TCP/IPv4)"* then click *"Properties"*.
 ## Select *"Obtain IP Address" automatically* and *"automatically obtain DNS Address"*.<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/DHCPWindows.png" width="400" title=""></p>Second: The *Anagate* network is set to <pre><code>IP address 192.168.1.254
 Netmask 255.255.255.0</code>
 ## Go to Start -> Settings->Control Panel >> Network and Internet >> Network and Sharing Centre.
