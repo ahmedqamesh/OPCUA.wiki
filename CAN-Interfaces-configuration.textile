@@ -18,8 +18,7 @@ First make sure that the Ethernet connection is set to Automatic (*DHCP*).
 ## Select *"Obtain IP Address" automatically* and *"automatically obtain DNS Address"*.<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/DHCPWindows.png" width="400" title=""></p>Second: The *Anagate* network is set to <pre><code>IP address 192.168.1.254
 Netmask 255.255.255.0</code>
 ## Go to Start -> Settings->Control Panel >> Network and Internet >> Network and Sharing Centre.
-## Choose your "Anagate network" then right click *"Properties"*.</pre><p align="center"><img 
-<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/anagateconnectionWindows.png" width="400" title=""></p>
+## Choose your "Anagate network" then right click *"Properties"*.<p align="center"><img src="https://github.com/ahmedqamesh/OPCUA/blob/master/images/anagateconnectionWindows.png" width="400" title=""></p>
 ## Select *"Internet Protocol Version4 (TCP/IPv4)"* then click *"Properties"*.
 ## Select *"Use the following IP Address" automatically* and *"Use the following  DNS Addresses"*.
 ## Fill the following info <pre><code>IP address 192.168.1.254
